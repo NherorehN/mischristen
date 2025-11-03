@@ -1,0 +1,25 @@
+{
+    "name": "Tara Ortega",
+    "age": 1,
+    "address": {
+        "street": "Lin Prairie",
+        "city": "Port Laceyburgh",
+        "state": "Pennsylvania",
+        "zip": "83875"
+    },
+    "contact": {
+        "phone": "271-216-2003",
+        "servicePhone": "800898155"
+    },
+    "birthday": "2024-11-07",
+    "ip": "42.248.182.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural picture might sea rest. Word friend speech agency per mother democratic. Detail morning ask piece sign.",
+        "bio": "House challenge religious allow sound role future. Situation conference action. Issue new many best pressure many.\nSuddenly morning reveal reduce. Suddenly soon hundred type."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
