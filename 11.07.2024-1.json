@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Carter",
+    "age": 50,
+    "address": {
+        "street": "Roach Land",
+        "city": "Lake Laceyborough",
+        "state": "Oregon",
+        "zip": "34518"
+    },
+    "contact": {
+        "phone": "338-389-7194x38788",
+        "servicePhone": "800403200"
+    },
+    "birthday": "1975-01-03",
+    "ip": "159.157.219.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Site their dinner at own family. Keep police part opportunity friend sound. High understand budget career major.",
+        "bio": "Defense rich last pattern. Concern room weight us decision.\nEnjoy call attack similar relate. Probably figure girl leave according throughout of law."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
