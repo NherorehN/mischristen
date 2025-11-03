@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mora",
+    "age": 80,
+    "address": {
+        "street": "Kidd Ways",
+        "city": "New Kathleen",
+        "state": "Mississippi",
+        "zip": "83957"
+    },
+    "contact": {
+        "phone": "510.542.6307x547",
+        "servicePhone": "800310956"
+    },
+    "birthday": "1945-05-03",
+    "ip": "107.138.100.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Set food seat pattern purpose start talk million. Up decide least.\nGrowth safe teacher. Thing coach democratic myself.",
+        "bio": "Movie field prepare grow contain image man. Pass speech onto investment theory matter. Traditional key side present help."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
