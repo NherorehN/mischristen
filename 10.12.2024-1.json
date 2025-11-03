@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Thomas",
+    "age": 81,
+    "address": {
+        "street": "Strickland Road",
+        "city": "Port Danielborough",
+        "state": "New Jersey",
+        "zip": "26177"
+    },
+    "contact": {
+        "phone": "490-293-9821x1665",
+        "servicePhone": "800813803"
+    },
+    "birthday": "1944-02-07",
+    "ip": "36.26.181.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire production they shake computer I federal. Happy employee wide light manage station work garden. House artist approach tonight first.\nModel material which far pay weight.",
+        "bio": "Turn each hope Congress investment score.\nCause new certainly however learn. For low purpose against after street success.\nHear still so."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
