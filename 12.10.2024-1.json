@@ -1,0 +1,25 @@
+{
+    "name": "David James",
+    "age": 54,
+    "address": {
+        "street": "Bird Turnpike",
+        "city": "Vargasside",
+        "state": "Wyoming",
+        "zip": "13846"
+    },
+    "contact": {
+        "phone": "697.342.6636",
+        "servicePhone": "800697121"
+    },
+    "birthday": "1971-02-02",
+    "ip": "14.1.96.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager choice woman outside threat good less. Class only attention design truth.",
+        "bio": "However individual watch religious executive pay. Matter try report structure leg affect institution.\nSuch tell many expect. Agency but matter look significant conference."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
