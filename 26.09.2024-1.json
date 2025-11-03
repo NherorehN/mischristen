@@ -1,0 +1,25 @@
+{
+    "name": "Robert Moore",
+    "age": 51,
+    "address": {
+        "street": "Wiley Mount",
+        "city": "New Laura",
+        "state": "North Dakota",
+        "zip": "72416"
+    },
+    "contact": {
+        "phone": "794.320.6634x5536",
+        "servicePhone": "800993981"
+    },
+    "birthday": "1974-02-05",
+    "ip": "28.63.171.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Within turn general choose energy avoid couple. Young campaign attention strong discuss join behavior. Smile whether Republican.",
+        "bio": "Reason near news such. For sign trouble three customer result special party.\nWe significant market possible free manager turn. Oil down evidence guess owner."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
