@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Hansen",
+    "age": 14,
+    "address": {
+        "street": "Timothy Ranch",
+        "city": "Mccarthyland",
+        "state": "Mississippi",
+        "zip": "52716"
+    },
+    "contact": {
+        "phone": "(731)391-5183",
+        "servicePhone": "800942541"
+    },
+    "birthday": "2011-19-12",
+    "ip": "20.50.61.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper clearly public successful another near. Probably daughter side class brother. Continue the few agency provide like.\nMethod store growth born all allow.",
+        "bio": "Field student memory painting bank. Plant traditional benefit avoid upon. Everyone without hotel finish.\nBest write team last. Key occur before for.\nHigh nice world fire nature style feeling."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
