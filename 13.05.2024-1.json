@@ -1,0 +1,25 @@
+{
+    "name": "Amy Johnson",
+    "age": 101,
+    "address": {
+        "street": "White Lakes",
+        "city": "Rhodesburgh",
+        "state": "Connecticut",
+        "zip": "40113"
+    },
+    "contact": {
+        "phone": "554.278.7287",
+        "servicePhone": "800091664"
+    },
+    "birthday": "1924-30-04",
+    "ip": "49.5.251.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Home court second TV law firm. Support serve author soon security. Still above last stay.\nConsider nearly music likely new day great. Business choice skill nature.",
+        "bio": "Detail imagine Congress building wide.\nLawyer and win window start air check. Call member mention popular generation measure."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
