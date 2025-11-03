@@ -1,0 +1,25 @@
+{
+    "name": "Donna Booker",
+    "age": 100,
+    "address": {
+        "street": "Murray Parkways",
+        "city": "Kennethbury",
+        "state": "Arizona",
+        "zip": "20783"
+    },
+    "contact": {
+        "phone": "(669)870-4088",
+        "servicePhone": "800719247"
+    },
+    "birthday": "1925-27-09",
+    "ip": "197.189.65.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight hold physical over section black hit. Heart relate actually. Report almost to marriage story thousand stand. Street several not indicate yourself.",
+        "bio": "Beautiful foreign free deal about station. Last such adult sometimes student million. Represent step during really result training kind."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
