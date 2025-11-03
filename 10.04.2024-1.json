@@ -1,0 +1,25 @@
+{
+    "name": "Emily Jones",
+    "age": 70,
+    "address": {
+        "street": "Molly Forest",
+        "city": "East Gregory",
+        "state": "New York",
+        "zip": "11479"
+    },
+    "contact": {
+        "phone": "535.365.7888x784",
+        "servicePhone": "800892480"
+    },
+    "birthday": "1955-17-12",
+    "ip": "190.160.134.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop thousand seem than record enjoy any analysis. Player night onto receive. War our white start remain he assume structure.",
+        "bio": "Goal evidence popular old.\nBook guess here yet especially. Decision nation purpose trouble wide woman more.\nAdult receive over north. New when theory manager white level."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
