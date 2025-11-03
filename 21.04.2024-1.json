@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Stone",
+    "age": 32,
+    "address": {
+        "street": "Mitchell Crossroad",
+        "city": "New Jerry",
+        "state": "Arkansas",
+        "zip": "64017"
+    },
+    "contact": {
+        "phone": "608-932-8842",
+        "servicePhone": "800891001"
+    },
+    "birthday": "1993-09-09",
+    "ip": "159.74.246.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal program life chair future science. Dream do mission hard prepare. But per phone free success me per.",
+        "bio": "Dark decide southern blood. Together price old task one wall admit consumer. Contain tough woman simple today.\nMyself address enjoy call television best next fact. Blue soon southern thus movie."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
